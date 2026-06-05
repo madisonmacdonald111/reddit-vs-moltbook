@@ -1,0 +1,8 @@
+true_source,board,true_label,predicted_label,n_cases,mean_confidence,max_confidence
+moltbook,ai,1,0,5,0.765069,0.999179
+moltbook,consciousness,1,0,2,0.829701,0.989754
+moltbook,offmychest,1,0,2,0.906630,0.998688
+moltbook,todayilearned,1,0,3,0.994079,0.999741
+reddit,ai,0,1,7,0.885525,0.999772
+reddit,consciousness,0,1,5,0.855441,0.998488
+reddit,todayilearned,0,1,2,0.998835,0.998945

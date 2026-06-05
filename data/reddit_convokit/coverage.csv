@@ -1,0 +1,13 @@
+subreddit,status,size_mb,path
+AI_Agents,missing,0,
+artificial,downloaded,16.49,data/reddit_convokit/artificial.corpus.zip
+consciousness,downloaded,0.99,data/reddit_convokit/consciousness.corpus.zip
+todayilearned,downloaded,4515.29,data/reddit_convokit/todayilearned.corpus.zip
+science,downloaded,1167.37,data/reddit_convokit/science.corpus.zip
+explainlikeimfive,downloaded,1895.43,data/reddit_convokit/explainlikeimfive.corpus.zip
+offmychest,downloaded,620.08,data/reddit_convokit/offmychest.corpus.zip
+shitposts,downloaded,0.04,data/reddit_convokit/shitposts.corpus.zip
+Showerthoughts,downloaded,1675.08,data/reddit_convokit/Showerthoughts.corpus.zip
+nosleep,downloaded,605.01,data/reddit_convokit/nosleep.corpus.zip
+news,downloaded,5368.41,data/reddit_convokit/news.corpus.zip
+politics,downloaded,12102.16,data/reddit_convokit/politics.corpus.zip

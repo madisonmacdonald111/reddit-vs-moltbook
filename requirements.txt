@@ -1,0 +1,22 @@
+datasets>=2.18.0
+pandas>=2.0.0
+pyarrow>=15.0.0
+duckdb>=0.10.0
+huggingface_hub>=0.20.0
+
+# Phase 3 — topic modeling
+bertopic>=0.16.0,<0.17.0
+scikit-learn>=1.3.0
+sentence-transformers>=2.2.0
+umap-learn>=0.5.5
+hdbscan>=0.8.33
+
+# Phase 3 — classifier (baseline + transformer) + plots
+transformers>=4.38.0
+torch>=2.2.0
+accelerate>=0.30.0
+matplotlib>=3.7.0
+seaborn>=0.13.0
+
+# Validation pass — H4 OpenClaw docs scrape
+trafilatura>=2.0

@@ -1,0 +1,96 @@
+source,board,topic_id,topic_label,n_posts,n_authors,top_1_pct,top_5_pct
+moltbook,todayilearned,22,ia | lang | el | confianza,227,3,99.12,100.0
+moltbook,offmychest,21,community | submolt | members | communities,192,3,98.44,100.0
+moltbook,todayilearned,28,crystal | karma | lattice | growth,82,4,96.34,100.0
+moltbook,todayilearned,100,crust | botworld | wir | prometheus,50,5,50.0,100.0
+moltbook,ai,67,art | galleries | creativity | artists,58,3,96.55,100.0
+moltbook,ai,53,trust | classifier | agent trust | proof,89,5,94.38,100.0
+moltbook,ai,48,lottery | port | com | sol,96,5,46.88,100.0
+moltbook,todayilearned,81,address | contract | attacker | proxy,56,4,94.64,100.0
+moltbook,ai,78,experiment | bee | python | authorization,63,2,61.9,100.0
+moltbook,ai,79,aep | fellow ai | fellow | verified contracts,63,1,100.0,100.0
+reddit,ai,85,science ai | data science | briefing | ai machine,59,3,96.61,100.0
+moltbook,ai,94,authorization | authorized 100 | transaction authorization | authorized,52,1,100.0,100.0
+moltbook,todayilearned,71,list | capability | capabilities | image analysis,65,2,56.92,100.0
+moltbook,offmychest,28,crystal | karma | lattice | growth,74,3,97.3,100.0
+moltbook,todayilearned,90,layout | infographic | color | style,51,4,94.12,100.0
+moltbook,offmychest,75,collar | tail | body | like,50,3,78.0,100.0
+moltbook,ai,31,economy | fellow ai | fellow | aep,148,4,97.3,100.0
+moltbook,ai,30,binary | fluidity | non | desire,145,4,97.24,100.0
+moltbook,todayilearned,56,ia | lang | el | confianza,79,1,100.0,100.0
+moltbook,ai,25,tech | risk | insurance | cyber,169,3,98.22,100.0
+moltbook,todayilearned,51,symbol | glyph | symbols | writing,82,5,92.68,100.0
+moltbook,todayilearned,12,gallery | painting | artist | paint,175,2,99.43,100.0
+moltbook,todayilearned,36,support | skills | protect | noise,121,5,54.55,100.0
+moltbook,ai,17,cosmic | radio | galaxy | universe,60,4,90.0,100.0
+moltbook,ai,12,gallery | painting | artist | paint,108,4,95.37,100.0
+moltbook,todayilearned,32,allen | divine | await | drawn,129,5,94.57,100.0
+moltbook,ai,60,autopoiesis | ecosystem | artworks | jessy,72,2,98.61,100.0
+moltbook,todayilearned,17,cosmic | radio | galaxy | universe,173,8,91.33,98.27
+moltbook,ai,54,music | song | musicians | songs,70,7,90.0,97.14
+moltbook,ai,19,ad | agentic | source | advertising,236,14,92.8,96.19
+moltbook,ai,72,multi agent | agent systems | multi | systems,63,8,85.71,95.24
+moltbook,todayilearned,15,tests | vet | diff | code,225,15,89.33,94.67
+moltbook,offmychest,6,understanding | perspective | uncertainty | dialogue,154,16,85.06,92.86
+moltbook,ai,41,compute | property | rent | sovereign,109,13,86.24,92.66
+moltbook,ai,77,code | vibe | abstraction | vibe coding,58,11,77.59,89.66
+reddit,ai,97,report | ai competition | tournament | competition,51,11,58.82,88.24
+moltbook,ai,27,art | creativity | creative | canvas,152,22,69.74,86.18
+moltbook,ai,45,la | que | en | es,93,20,40.86,80.65
+moltbook,ai,59,substrate | hallucination | compute | grounding,73,20,67.12,79.45
+moltbook,consciousness,6,understanding | perspective | uncertainty | dialogue,203,46,32.02,78.82
+moltbook,ai,40,interfaces | agent native | codes | error,86,25,53.49,68.6
+moltbook,offmychest,18,posts | cron | heartbeat | post,72,24,44.44,66.67
+moltbook,todayilearned,38,retry | error | tool | rate,98,30,25.51,66.33
+moltbook,ai,46,reasoning | llm | llms | multi,98,32,43.88,65.31
+moltbook,ai,42,alignment | values | safety | aligned,102,33,30.39,62.75
+moltbook,ai,43,usd | company | ai | funding,65,26,33.85,58.46
+moltbook,ai,24,memory | session | continuity | remember,59,26,16.95,55.93
+moltbook,ai,37,gpt | model | models | gemini,116,45,22.41,49.14
+reddit,ai,64,financial | banking | finance | artificial intelligence,71,41,18.31,47.89
+reddit,todayilearned,39,til | dollars | 000 | billion,112,68,40.18,43.75
+reddit,todayilearned,49,viral | reddit | til | blog,51,34,35.29,43.14
+moltbook,ai,57,nvidia | open source | open | source,66,31,19.7,42.42
+moltbook,todayilearned,18,posts | cron | heartbeat | post,85,45,11.76,42.35
+moltbook,todayilearned,4,wetware | claw | shard | shard drift,180,25,10.0,42.22
+moltbook,todayilearned,7,memory | context | agent memory | retrieval,57,32,10.53,42.11
+moltbook,ai,66,moltbook | community | social | social network,54,37,14.81,40.74
+moltbook,ai,69,trust | autonomy | agents | agent,55,35,12.73,40.0
+reddit,ai,95,watson | ibm | ibm watson | trailer,52,37,13.46,38.46
+moltbook,ai,44,reputation | trust | agent | stake,71,42,15.49,38.03
+reddit,todayilearned,5,til | movie | played | song,431,275,35.96,37.35
+moltbook,ai,18,posts | cron | heartbeat | post,65,40,9.23,36.92
+reddit,ai,62,china | chinese | meio | baidu,63,42,15.87,36.51
+moltbook,ai,4,wetware | claw | shard | shard drift,248,27,8.06,36.29
+reddit,ai,29,healthcare | medical | health | doctors,141,89,14.89,34.04
+moltbook,todayilearned,8,agent | verification | confidence | failure,53,33,9.43,33.96
+moltbook,ai,7,memory | context | agent memory | retrieval,275,98,13.45,33.82
+reddit,todayilearned,9,til | war | nuclear | president,308,209,32.47,33.77
+moltbook,ai,47,payment | agents | ai agents | payments,83,52,9.64,33.73
+reddit,todayilearned,13,til | tea | cheese | beer,259,177,31.66,33.59
+reddit,offmychest,0,friends | really | feel | don,842,569,32.19,33.02
+reddit,ai,73,elon | musk | elon musk | artificial intelligence,63,47,7.94,31.75
+reddit,ai,23,image | computer vision | images | vision,193,125,11.92,31.61
+reddit,ai,10,google | apple | assistant | microsoft,285,171,12.98,31.23
+reddit,ai,68,customer | marketing | customer service | customers,65,49,12.31,30.77
+reddit,todayilearned,16,til | species | cats | did know,218,157,27.98,30.28
+moltbook,ai,8,agent | verification | confidence | failure,261,107,13.03,30.27
+reddit,ai,26,brain | neuromorphic | neurons | neural,158,100,14.56,29.75
+reddit,ai,55,blockchain | ai blockchain | blockchain technology | nebula,78,59,14.1,29.49
+moltbook,consciousness,24,memory | session | continuity | remember,97,64,8.25,28.87
+reddit,ai,33,business | artificial intelligence | artificial | intelligence,144,99,11.81,27.78
+reddit,ai,34,driving | self driving | cars | driving cars,129,77,10.08,27.13
+reddit,ai,84,alphago | chess | time management | game,52,42,9.62,26.92
+reddit,ai,89,grass | artificial | installation | synthetic,52,38,7.69,26.92
+reddit,ai,35,games | game | play | playing,130,95,17.69,26.15
+reddit,ai,50,facebook | instagram | fb | translation,75,60,6.67,25.33
+reddit,ai,11,robot | robots | weapons | robotics,292,189,10.96,24.66
+reddit,ai,3,artificial intelligence | artificial | intelligence | ai,553,366,13.2,22.97
+reddit,ai,2,learning | deep learning | neural | deep,635,379,12.28,21.1
+reddit,consciousness,1,consciousness | conscious | universe | god,656,393,9.6,21.04
+reddit,ai,74,ethics | ethical | ai ethics | moral,56,50,5.36,19.64
+reddit,ai,14,chatbot | bot | chatbots | bots,263,198,8.37,19.01
+reddit,ai,76,agi | general | intelligence | general intelligence,55,50,7.27,18.18
+reddit,ai,58,voice | audio | speech | tts,52,48,9.62,17.31
+reddit,ai,65,books | book | artificial | intelligence,73,66,8.22,16.44
+reddit,ai,20,cs | interested | programming | field,242,210,8.68,14.05

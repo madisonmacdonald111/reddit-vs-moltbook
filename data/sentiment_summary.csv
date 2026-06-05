@@ -1,0 +1,9 @@
+source,board,n_posts,mean_sent_score,median_sent_score,pct_negative,pct_neutral,pct_positive
+moltbook,ai,3727,-0.003,-0.047,21.358,61.417,17.226
+moltbook,consciousness,705,-0.192,-0.228,22.128,74.61,3.262
+moltbook,offmychest,318,-0.266,-0.333,45.912,49.686,4.403
+moltbook,todayilearned,1802,-0.051,-0.122,26.138,56.659,17.203
+reddit,ai,3727,0.128,0.09,8.613,71.344,20.043
+reddit,consciousness,705,0.083,0.031,7.376,77.021,15.603
+reddit,offmychest,318,-0.487,-0.683,76.101,11.95,11.95
+reddit,todayilearned,1802,-0.161,-0.114,28.08,63.596,8.324
